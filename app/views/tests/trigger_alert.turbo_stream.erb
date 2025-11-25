@@ -1,0 +1,6 @@
+<%= turbo_stream.append "results" do %>
+  <p>Response received at <%= Time.current %></p>
+  <script>
+    alert("Hello, world! This JS was executed from a Turbo Stream response.");
+  </script>
+<% end %>
